@@ -16,4 +16,8 @@ If you post a question here, the answer will also be posted here and will theref
 
 Do you think it would be a good idea to use GitHub's Issue system as a place for asking questions? Everyone is still able to see everything, plus then you can search the questions and see if yours has been asked a lot easier. Plus, then you don't have to worry about people editing other parts of this wiki page that they shouldn't be editing (like Question 1, for instance).
 
+**Answer**
+
+Yes, I thought about using the issue system for questions, and it seems like a good idea.  However, I thought students might be more reluctant to ask a simple question if it meant they had to make it an "issue"---seems too serious.  In any case, people are welcomed to open new issues here as well, and if that's what students decide to use, that's fine with me. 
+
 ------------------------
