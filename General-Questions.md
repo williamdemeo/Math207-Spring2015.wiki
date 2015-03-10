@@ -18,6 +18,6 @@ Do you think it would be a good idea to use GitHub's Issue system as a place for
 
 **Answer**
 
-Yes, I thought about using the issue system for questions, and it seems like a good idea.  However, I thought students might be more reluctant to ask a simple question if it meant they had to make it an "issue"---seems too serious.  In any case, people are welcomed to open new issues here as well, and if that's what students decide to use, that's fine with me. 
+Yes, I thought about using the issue system for questions, and it seems like a good idea.  However, I thought students might be more reluctant to ask a simple question if it meant they had to make it an "issue"---seems too serious.  In any case, everyone is certainly welcomed to use the issue tracker and open a new issue to post a question (or raise an issue).  If that's what students decide to use, that's fine with me!
 
 ------------------------
