@@ -10,3 +10,12 @@ Why should I bother posting a question here when I could just as easily email th
 **Answer** 
 
 If you post a question here, the answer will also be posted here so that many students can benefit from it.  Also, the prof prefers to use a public forum to answer questions, so if you post here the response time will usually be quicker than if you use email.  Finally, posting here means it's possible for students to answer, and you might end up with an answer faster than if you had only emailed the prof.
+
+----------------------------
+**Question 2**
+
+How can I enter subscripts, like s<sub>1</sub>, in WebAssign.
+
+**Answer**
+
+For the example s<sub>1</sub>, type the letter s, then type an underscore character _, which should put you in subscript mode.  Then type 1. Use the right arrow to exit subscript mode.
