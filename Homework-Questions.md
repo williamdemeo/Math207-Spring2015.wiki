@@ -18,4 +18,4 @@ How can I enter subscripts, like s<sub>1</sub>, in WebAssign.
 
 **Answer**
 
-For the example s<sub>1</sub>, type the letter s, then type an underscore character _, which should put you in subscript mode.  Then type 1. Use the right arrow to exit subscript mode.
+For the example s<sub>1</sub>, type the letter s, then type the underscore symbol _, which should put you in subscript mode.  Then type 1. Use the right arrow to exit subscript mode.
