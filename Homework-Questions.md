@@ -1,4 +1,4 @@
-If you have questions about the homework, it's probably best to use the "Ask my Instructor" button on WebAssign.  However, you are encouraged to edit this page using the green Edit button above, and type any general homework questions in the box that appears. (For example, you may have a question that pertains to an entire homework assignment, or you may have a question that you think one of your classmates could answer.)  
+If you have questions about the homework, it's probably best to use the "Ask my teacher" link at the top right of each WebAssign exercise.  However, you are encouraged to edit this page using the green Edit button above, and type any general homework questions in the box that appears. (For example, you may have a question that pertains to an entire homework assignment, or you may have a question that you think one of your classmates could answer.)  
 
 If you don't see an Edit button, it means you have not yet logged into your GitHub account.  If you don't have a GitHub account, consider creating one---it's free!
 
