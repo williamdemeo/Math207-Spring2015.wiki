@@ -20,6 +20,10 @@ How can I enter subscripts, like s<sub>1</sub>, in WebAssign.
 
 For the example s<sub>1</sub>, type the letter s, then type the underscore symbol _, which should put you in subscript mode.  Then type 1. Use the right arrow to exit subscript mode.
 
+**or**
+
+When you click inside of the answer section a tab opens up called the "calcPad". Click on the "function" heading and the upper left option is for underscore. The option shows a large square with a smaller "underscored" square next to it. Once you click on it the same two boxes appear in your answer section.
+
 ----------------------------
 **Question 3**
 
