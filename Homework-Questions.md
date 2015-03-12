@@ -31,4 +31,4 @@ WebAssign does not like my format. I am using the same format as the book. Quest
 
 **Answer**
 
-At least one of the questions specifies exactly how such answers should be formatted. It instructs you to name the vectors s<sub>1</sub>, s<sub>2</sub>, etc and to write your answers as linear combinations of these, say, 2s<sub>1</sub> + 3s<sub>2</sub> or what have you.
+At least one of the questions specifies exactly how such answers should be formatted. It instructs you to name the vectors s<sub>1</sub>, s<sub>2</sub>, etc and to write your answers as linear combinations of these, say, -2s<sub>1</sub> - 3s<sub>2</sub> or what have you.
