@@ -28,3 +28,7 @@ When you click inside of the answer section a tab opens up called the "calcPad".
 **Question 3**
 
 WebAssign does not like my format. I am using the same format as the book. Question 1 (in HW 4.4) states: Write each vector as a linear combination of the vectors in S. The first one is S = {(1,2,-2),(2,-1,1)} and you are given z = (-8,-1,1). I set up my matrix and found the answer to be z = -2(1,2,-2)-3(2,-1,1). When I put my answer in WebAssign it tells me that "Your answer cannot be understood or graded". What is the proper format?
+
+**Answer**
+
+At least one of the questions specifies exactly how such answers should be formatted. It instructs you to name the vectors s<sub>1</sub>, s<sub>2</sub>, etc and to write your answers as linear combinations of these, say, 2s<sub>1</sub> + 3s<sub>2</sub> or what have you.
