@@ -4,7 +4,7 @@ Recall the following exercise from the homework:
 
 4.4.1. Write the vector v = (−2, −6, 6) as a linear combination of the vectors in the set S = {(1, 2, −2), (2, −1, 1)}.
 
-There are many ways to solve this problem using a computer, and while this will be of absolutely no use to you on the exams in this course, it can be handy when preparing for the exams as a way to check your handwritten work.  And now that I trust you have all had plenty of practice computing the row-reduced-echelon-form of a matrix, you needn't continue to torture yourself by carrying out these computations that have become routine and tedious.
+There are many ways to solve this problem using a computer, and while this will be of absolutely no use to you on the exams in this course, it can be handy when preparing for the exams as a way to check your handwritten work.  And now that I trust you have all had plenty of practice computing the row-reduced-echelon-form of a matrix, you needn't continue to torture yourself by carrying out these computations that have become routine and tedious. (If you don't see why we need rref for this, see the answer to Question 4 on the [Homework Questions](https://github.com/williamdemeo/Math207-Spring2015/wiki/Homework-Questions) wiki page.)
 
 One very widely available piece of open source (free!) software that can do linear algebra is the [Python](https://www.python.org/) programming language.  You really don't have to be a serious computer programmer to be able to use Python effectively. It is what we call an "interpreted" language, which basically means you can interact with it as you would with a sophisticated calculator---enter a command and it spits out the result.
 
