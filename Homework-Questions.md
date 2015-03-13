@@ -51,7 +51,7 @@ For this problem, you want to represent the vector v as a linear combination of 
 
 **A Solution Using the Computer**
 
-There are many ways to solve this problem using a computer, which can be especially useful for checking your handwritten work.  And now that I trust you have all had plenty of practice computing the row-reduced-echelon-form of a matrix, you needn't continue to torture yourself by carrying out computations that have become routine and tedious. So we should learn how to make the computer do the tedious work for us!  I'll demonstrate this in the lecture after the break, but here's a brief intro:
+There are many ways to solve this problem using a computer, which can be especially useful for checking your handwritten work.  And now that I trust you have all had plenty of practice computing the row-reduced-echelon-form of a matrix, you needn't continue to torture yourself by carrying out these computations that have become routine and tedious. So we should learn how to make the computer do the tedious work for us!  I'll demonstrate this in the lecture after the break, but here's a brief intro:
 
 One of the most widely available open source software is the Python interpreter.  You don't have to be a serious computer programmer to be able to make use of the Python programming language. It's what's known as an interpreted language, so it can basically be used as a sophisticated calculator.
 
