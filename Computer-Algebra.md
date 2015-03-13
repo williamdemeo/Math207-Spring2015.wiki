@@ -8,7 +8,7 @@ There are many ways to solve this problem using a computer, and while this will 
 
 One very widely available piece of open source (free!) software that can do linear algebra is the [Python](https://www.python.org/) programming language.  You really don't have to be a serious computer programmer to be able to use Python effectively. It is what we call an "interpreted" language, which basically means you can interact with it as you would with a sophisticated calculator---enter a command and it spits out the result.
 
-If you don't have [Python](https://www.python.org/) installed on your computer, that's okay---you can still try this example by visiting the site www.python.org and using the "interactive shell" which allows you to use Python through your web browser.
+If you don't have Python installed on your computer, that's okay---you can still try this example by visiting the site www.python.org and using the "interactive shell" which allows you to use Python through your web browser.
 
 You can have Python compute the row-reduced-echelon form of a matrix with the function rref().  To solve the problem above, we put the vectors in the columns of a matrix, and compute the rref, as follows:  
 
