@@ -47,7 +47,7 @@ I've been working on the problem below for a while and can't find a solution. I'
 
 **Answer**
 
-For this problem, you want to represent the vector v as a linear combination of the vectors s1 and s2.  That is, you need to find the coefficients c1 and c2 in the following system of equations: c1 s1 + c2 s2 = v.  My recommendation for the "fastest" way to do this is to use the method we went over in lecture: namely, construct the augmented matrix A = [s1 s2 v], where s1, s2, v are the *columns* of A (not the rows), and then reduce A using elementary row operations.  The only faster way I know of, besides using the computer, is to look for some immediately obvious linear relationships. For example, v might just be a scalar multiple of one of the vectors, say, v = 2 s1.
+For this problem, you want to represent the vector v as a linear combination of the vectors s1 and s2.  That is, you need to find the coefficients c1 and c2 in the following system of equations: c1 s1 + c2 s2 = v.  My recommendation for the "fastest" way to do this is to use the method we went over in lecture: namely, construct the augmented matrix A = [s1 s2 v], where s1, s2, v are the *columns* of A (not the rows), and then reduce A using elementary row operations.  The only faster way I know of, besides using the computer, is to look for some immediately obvious linear relationships. For example, v might just be a scalar multiple of one of the vectors, say, v = 2 s1. (But for this problem, I don't see any obvious linear relationships.)
 
 **A Solution Using the Computer**
 
