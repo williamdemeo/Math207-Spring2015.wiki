@@ -49,35 +49,4 @@ I've been working on the problem below for a while and can't find a solution. I'
 
 For this problem, you want to represent the vector v as a linear combination of the vectors s1 and s2.  That is, you need to find the coefficients c1 and c2 in the following system of equations: c1 s1 + c2 s2 = v.  My recommendation for the "fastest" way to do this is to use the method we went over in lecture: namely, construct the augmented matrix A = [s1 s2 v], where s1, s2, v are the *columns* of A (not the rows), and then reduce A using elementary row operations.  The only faster way I know of, besides using the computer, is to look for some immediately obvious linear relationships. For example, v might just be a scalar multiple of one of the vectors, say, v = 2 s1. (But for this problem, I don't see any obvious linear relationships.)
 
-**A Solution Using the Computer**
-
-There are many ways to solve this problem using a computer, which can be especially useful for checking your handwritten work.  And now that I trust you have all had plenty of practice computing the row-reduced-echelon-form of a matrix, you needn't continue to torture yourself by carrying out these computations that have become routine and tedious. So we should learn how to make the computer do the boring work for us!  I'll demonstrate this in the lecture after the break, but here's a brief intro:
-
-One very widely available piece of open source (free!) software that can do linear algebra is the [Python](https://www.python.org/) programming language.  Don't worry, you really don't have to be a serious computer programmer to be able to use Python effectively. It is what we call an "interpreted" language, which basically means you can interact with it as you would with a sophisticated calculator---enter a command and it spits out the result.
-
-If you don't have [Python](https://www.python.org/)Python installed on your computer, that's okay, you can still try the example below by visiting the site www.python.org and using the "interactive shell" which allows you to use Python through your web browser.
-
-Assuming you do have [Python](https://www.python.org/) installed, as well as a Python module called [sympy](http://www.sympy.org/en/index.html), you can solve a linear system of equations by having Python compute the row-reduced-echelon form with the function rref().  
-
-Here are the commands you would use for the example above:
-
-    >>> import sympy
-    >>> from sympy import Matrix
-    >>> A = Matrix([[1,2,-2],[2,-1,-6],[-2,1,6]])
-    >>> A
-    Matrix([
-    [ 1,  2, -2],
-    [ 2, -1, -6],
-    [-2,  1,  6]])
-
-    >>> A.rref()
-    (Matrix([
-    [1, 0, -14/5],
-    [0, 1,   2/5],
-    [0, 0,     0]]), [0, 1])
-
-This says that the coefficients are c1 = -14/5 and c2 = 2/5.
-
-More information about the sympy module is at
-
-http://docs.sympy.org/latest/modules/matrices/matrices.html?highlight=rref
+See also: [A Solution Using the Computer](https://github.com/williamdemeo/Math207-Spring2015/wiki/Computer-Algebra)
