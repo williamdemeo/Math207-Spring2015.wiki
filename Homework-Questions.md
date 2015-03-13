@@ -55,8 +55,7 @@ There are many ways to solve this problem using a computer, which can be especia
 
 Among the most widely available open source software is the Python interpreter.  You don't have to be a serious computer programmer to be able to make effective use of the Python programming language. It is an "interpreted" language, which basically means you can interact with it as you would with a sophisticated calculator---enter a command and it immediately spits out the result.
 
-If you happen to have the Python interpreter installed on your computer (and the Python module called sympy), you can have the computer solve the problem above by first constructing the matrix A, and then having python compute the row-reduced-echelon form using the function rref().  Here are the commands for executing this:
-
+If you happen to have the [Python interpreter](https://www.python.org/) installed on your computer (and the Python module called [sympy](http://www.sympy.org/en/index.html)), you can solve the problem above by having python compute the row-reduced-echelon form using the function rref().  Here are the commands for the example above:
 
     >>> import sympy
     >>> A = Matrix([[1,2,-2],[2,-1,-6],[-2,1,6]])
@@ -74,4 +73,6 @@ If you happen to have the Python interpreter installed on your computer (and the
 
 This says that the coefficients are c1 = -14/5 and c2 = 2/5.
 
-Maybe, after the break, I'll go over how to get the computer to do some of these things like rref.  
+More information about the sympy module is at
+
+http://docs.sympy.org/latest/modules/matrices/matrices.html?highlight=rref
