@@ -53,7 +53,7 @@ For this problem, you want to represent the vector v as a linear combination of 
 
 There are many ways to solve this problem using a computer, which can be especially useful for checking your handwritten work.  And now that I trust you have all had plenty of practice computing the row-reduced-echelon-form of a matrix, you needn't continue to torture yourself by carrying out these computations that have become routine and tedious. So we should learn how to make the computer do the boring work for us!  I'll demonstrate this in the lecture after the break, but here's a brief intro:
 
-One of the most widely available open source software is the Python interpreter.  You don't have to be a serious computer programmer to be able to make use of the Python programming language. It's what's known as an interpreted language, so it can basically be used as a sophisticated calculator.
+Among the most widely available open source software is the Python interpreter.  You don't have to be a serious computer programmer to be able to make effective use of the Python programming language. It is an "interpreted" language, which basically means you can interact with it as you would with a sophisticated calculator---enter a command and it immediately spits out the result.
 
 If you happen to have the Python interpreter installed on your computer (and the Python module called sympy), you can have the computer solve the problem above by first constructing the matrix A, and then having python compute the row-reduced-echelon form using the function rref().  Here are the commands for executing this:
 
