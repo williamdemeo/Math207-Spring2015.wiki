@@ -58,6 +58,7 @@ Among the most widely available open source software is the Python interpreter. 
 If you happen to have the [Python interpreter](https://www.python.org/) installed on your computer (and the Python module called [sympy](http://www.sympy.org/en/index.html)), you can solve the problem above by having python compute the row-reduced-echelon form using the function rref().  Here are the commands for the example above:
 
     >>> import sympy
+    >>> from sympy import Matrix
     >>> A = Matrix([[1,2,-2],[2,-1,-6],[-2,1,6]])
     >>> A
     Matrix([
