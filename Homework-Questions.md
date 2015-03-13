@@ -36,3 +36,42 @@ At least one of the questions specifies exactly how such answers should be forma
 (-2)s<sub>1</sub> + (-3)s<sub>2</sub> 
 
 or what have you.
+
+---------------------------------
+
+**Question 4**
+I've been working on the problem below for a while and can't find a solution. I'm so invested in it now I honestly don't care about the point, I just want to know what the answer is and what your recommendation is for the fastest way to find it.
+
+4.4.1. Write the vector v = (−2, −6, 6) as a linear combination of the vectors in the set S = {(1, 2, −2), (2, −1, 1)}.
+
+
+**Answer**
+
+For this problem, you want to represent the vector v as a linear combination of the vectors s1 and s2.  That is, you need to find the coefficients c1 and c2 in the following system of equations: c1 s1 + c2 s2 = v.  My recommendation for the "fastest" way to do this is to use the method we went over in lecture: namely, construct the augmented matrix A = [s1 s2 v], where s1, s2, v are the *columns* of A (not the rows), and then reduce A using elementary row operations.  The only faster way I know of, besides using the computer, is to look for some immediately obvious linear relationships. For example, v might just be a scalar multiple of one of the vectors, say, v = 2 s1.
+
+**A Solution Using the Computer**
+
+There are many ways to solve this problem using a computer, which can be especially useful for checking your handwritten work.  And now that I trust you have all had plenty of practice computing the row-reduced-echelon-form of a matrix, you needn't continue to torture yourself by carrying out computations that have become routine and tedious. So we should learn how to make the computer do the tedious work for us!  I'll demonstrate this in the lecture after the break, but here's a brief intro:
+
+One of the most widely available open source software is the Python interpreter.  You don't have to be a serious computer programmer to be able to make use of the Python programming language. It's what's known as an interpreted language, so it can basically be used as a sophisticated calculator.
+
+If you happen to have the Python interpreter installed on your computer (and the Python module called sympy), you can have the computer solve the problem above by first constructing the matrix A, and then having python compute the row-reduced-echelon form using the function rref().  Here are the commands for executing this:
+
+
+    >>> import sympy
+    >>> A = Matrix([[1,2,-2],[2,-1,-6],[-2,1,6]])
+    >>> A
+    Matrix([
+    [ 1,  2, -2],
+    [ 2, -1, -6],
+    [-2,  1,  6]])
+
+    >>> A.rref()
+    (Matrix([
+    [1, 0, -14/5],
+    [0, 1,   2/5],
+    [0, 0,     0]]), [0, 1])
+
+This says that the coefficients are c1 = -14/5 and c2 = 2/5.
+
+Maybe, after the break, I'll go over how to get the computer to do some of these things like rref.  
