@@ -40,6 +40,7 @@ or what have you.
 ---------------------------------
 
 **Question 4**
+
 I've been working on the problem below for a while and can't find a solution. I'm so invested in it now I honestly don't care about the point, I just want to know what the answer is and what your recommendation is for the fastest way to find it.
 
 4.4.1. Write the vector v = (−2, −6, 6) as a linear combination of the vectors in the set S = {(1, 2, −2), (2, −1, 1)}.
