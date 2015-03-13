@@ -53,9 +53,13 @@ For this problem, you want to represent the vector v as a linear combination of 
 
 There are many ways to solve this problem using a computer, which can be especially useful for checking your handwritten work.  And now that I trust you have all had plenty of practice computing the row-reduced-echelon-form of a matrix, you needn't continue to torture yourself by carrying out these computations that have become routine and tedious. So we should learn how to make the computer do the boring work for us!  I'll demonstrate this in the lecture after the break, but here's a brief intro:
 
-Among the most widely available open source software is the Python interpreter.  You don't have to be a serious computer programmer to be able to make effective use of the Python programming language. It is an "interpreted" language, which basically means you can interact with it as you would with a sophisticated calculator---enter a command and it immediately spits out the result.
+One very widely available piece of open source (free!) software that can do linear algebra is the [Python](https://www.python.org/) programming language.  Don't worry, you really don't have to be a serious computer programmer to be able to use Python effectively. It is what we call an "interpreted" language, which basically means you can interact with it as you would with a sophisticated calculator---enter a command and it spits out the result.
 
-If you happen to have the [Python interpreter](https://www.python.org/) installed on your computer (and the Python module called [sympy](http://www.sympy.org/en/index.html)), you can solve the problem above by having python compute the row-reduced-echelon form using the function rref().  Here are the commands for the example above:
+If you don't have [Python](https://www.python.org/)Python installed on your computer, that's okay, you can still try the example below by visiting the site www.python.org and using the "interactive shell" which allows you to use Python through your web browser.
+
+Assuming you do have [Python](https://www.python.org/) installed, as well as a Python module called [sympy](http://www.sympy.org/en/index.html), you can solve a linear system of equations by having Python compute the row-reduced-echelon form with the function rref().  
+
+Here are the commands you would use for the example above:
 
     >>> import sympy
     >>> from sympy import Matrix
