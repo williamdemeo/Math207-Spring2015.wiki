@@ -10,7 +10,7 @@ One very widely available piece of open source (free!) software that can do line
 
 If you don't have Python installed on your computer, that's okay---you can still try this example by visiting the site www.python.org and using the "interactive shell" which allows you to use Python through your web browser.
 
-You can have Python compute the row-reduced-echelon form of a matrix with the function rref().  To solve the problem above, we put the vectors in the columns of a matrix, and compute the rref, as follows:  
+You can compute the row-reduced-echelon form of a matrix with the function rref().  To solve the problem above, we put the vectors in the columns of a matrix, and compute the rref, as follows:  
 
     >>> import sympy
     >>> from sympy import Matrix
