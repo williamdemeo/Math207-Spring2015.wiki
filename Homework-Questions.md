@@ -55,11 +55,13 @@ See also: [A Solution Using the Computer](https://github.com/williamdemeo/Math20
 
 ------------------------
 **Question 5**
+
 Problem 3 on HW from Section 4.7 asks us to find a basis for the column space for the matrix
 
 [1 2 6]	
 
 I'm not sure how to do this one since it is only 1 row...I tried to do the transpose and that didn't work either. How do you do reduced row echelon form with just one row/column?
 
-**Answer:**
+**Answer**
+
 Each column is a vector (of length 1).  You have three columns, so you have three vectors [1], [2], and [6].  They live in the vector space R.  The space R is one-dimensional---there is exactly one vector in a basis for the space.  So just pick one of the vectors to be the basis.  (Any vector will do, but WebAssign will probably (wrongly) complain if you use the vector [2] as your basis vector.)
