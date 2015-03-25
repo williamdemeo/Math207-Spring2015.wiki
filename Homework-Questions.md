@@ -51,3 +51,15 @@ I've been working on the problem below for a while and can't find a solution. I'
 For this problem, you want to represent the vector v as a linear combination of the vectors s1 and s2.  That is, you need to find the coefficients c1 and c2 in the following system of equations: c1 s1 + c2 s2 = v.  My recommendation for the "fastest" way to do this is to use the method we went over in lecture: namely, construct the augmented matrix A = [s1 s2 v], where s1, s2, v are the *columns* of A (not the rows), and then reduce A using elementary row operations.  The only faster way I know of, besides using the computer, is to look for some immediately obvious linear relationships. For example, v might just be a scalar multiple of one of the vectors, say, v = 2 s1. (But for this problem, I don't see any obvious linear relationships.)
 
 See also: [A Solution Using the Computer](https://github.com/williamdemeo/Math207-Spring2015/wiki/Computer-Algebra)
+
+
+------------------------
+**Question 5**
+Problem 3 on HW from Section 4.7 asks us to find a basis for the column space for the matrix
+
+[1 2 6]	
+
+I'm not sure how to do this one since it is only 1 row...I tried to do the transpose and that didn't work either. How do you do reduced row echelon form with just one row/column?
+
+**Answer:**
+Each column is a vector (of length 1).  You have three columns, so you have three vectors [1], [2], and [6].  They live in the vector space R.  The space R is one-dimensional---there is exactly one vector in a basis for the space.  So just pick one of the vectors to be the basis.  (Any vector will do, but WebAssign will probably (wrongly) complain if you use the vector [2] as your basis vector.)
