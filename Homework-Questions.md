@@ -56,7 +56,7 @@ See also: [A Solution Using the Computer](https://github.com/williamdemeo/Math20
 ------------------------
 **Question 5**
 
-Problem 3 on HW from Section 4.7 asks us to find a basis for the column space for the matrix
+Problem 3 on HW from Section 4.6 asks us to find a basis for the column space for the matrix
 
 [1 2 6]	
 
@@ -65,3 +65,19 @@ I'm not sure how to do this one since it is only 1 row...I tried to do the trans
 **Answer**
 
 Each column is a vector (of length 1).  You have three columns, so you have three vectors [1], [2], and [6].  They live in the vector space R.  The space R is one-dimensional---there is exactly one vector in a basis for the space.  So just pick one of the vectors to be the basis.  (Any vector will do, but WebAssign will probably (wrongly) complain if you use the vector [2] as your basis vector.)
+
+
+--------------------------
+**Question 6**
+
+Problem 6 on the homework for Section 4.6 asks us to find a basis for and the dimension of the solution space of the homogeneous system of linear equations.
+
+x + 4y − 2z = 0
+
+−5x − 20y + 10z = 0
+
+I got this answer right through guess and check, but I have no idea why this basis consists of two row vectors instead of two column vectors. It seems inconsistent with the answer to problem 4 of the same homework.
+
+**Answer**
+
+I agree with you.  This is inconsistent, and the basis vectors for this one would be more sensibly presented as column vectors.  I'm not sure why WebAssign wants them in row vector form.  All I can say is that it looks like the answer template was set up by default to accept two row vectors... though I realize that seems arbitrary because you can resent the answer template to whatever dimensions you wish.  So I guess I don't really have a good answer for this one.  Rest assured that, when it really counts in this class (e.g. on a test), such ambiguities will not arise.  I will accept your answers as rows or columns.  Unless I specifically state that you must give the answer as a row (col) vector, it doesn't matter which you use on the test.
