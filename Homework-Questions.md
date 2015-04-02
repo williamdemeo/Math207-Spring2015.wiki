@@ -81,3 +81,13 @@ I got this answer right through guess and check, but I have no idea why this bas
 **Answer**
 
 I agree with you.  This is inconsistent, and the basis vectors for this one would be more sensibly presented as column vectors.  I'm not sure why WebAssign wants them in row vector form.  All I can say is that it looks like the answer template was set up by default to accept two row vectors... though I realize that seems arbitrary because you can resent the answer template to whatever dimensions you wish.  So I guess I don't really have a good answer for this one.  Rest assured that, when it really counts in this class (e.g. on a test), such ambiguities will not arise.  I will accept your answers as rows or columns.  Unless I specifically state that you must give the answer as a row (col) vector, it doesn't matter which you use on the test.
+
+**Question 7**
+I am working on the Section 5.2 Homework, Problem 1, and can't seem to get the right answer. 
+u=(-4,0) v=(5,2)
+a. I got this part right by following the formula provided
+b. ||u|| I am using ((-4)^2+(0)^2)^1/2 = 4 and the answer is coming back wrong. I practiced another version where u=(0,-4) and 4 was the correct answer. What am I doing wrong? 
+c. ||v|| I am using ((5)^2+(2)^2)^1/2 = sqrt(29) 
+d. d(u,v) I am using sqrt((-4-5)^2+(0-2)^2)= sqrt(85) 
+
+I followd te formulas given form the book and discussed in class and cannot figure out my source of error. 
