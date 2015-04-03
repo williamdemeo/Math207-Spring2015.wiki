@@ -96,3 +96,7 @@ c. ||v|| I am using sqrt((5)^2+(2)^2) = sqrt(29)
 d. d(u,v) I am using sqrt((-4-5)^2+(0-2)^2)= sqrt(85) 
 
 I followed the formulas given form the book and discussed in class and cannot figure out my source of error. 
+
+**Answer**
+
+Actually, you are not following the *correct* formula given in the book and discussed in class.  As explained in lecture, to compute length, you must use the inner product (which is not necessarily the dot product).  Since the distance d(u,v) is defined to be ||u - v||, the same comment applies to distance.  That is, use the inner product (not the dot product) to compute it.
