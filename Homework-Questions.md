@@ -121,6 +121,6 @@ If you get stuck, you may look at my solution, which is posted in the file:
 
 https://github.com/williamdemeo/Math207-Spring2015/blob/master/homework/Problem_4-4-57.pdf
 
-Word of warning: if you look at my solution without trying to solve it yourself, you are not giving yourself a chance to really learn the methods and it may be difficult to solve such problems on the test.  So, please try to solve this one on your own first.
+Word of warning: if you look at my solution without trying to solve it yourself, you are not giving yourself a chance to really learn the methods and you may find it difficult to solve such problems on the test.  So, please try to solve this one on your own first.
 
 -----------------------------------
