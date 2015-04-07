@@ -124,3 +124,13 @@ https://github.com/williamdemeo/Math207-Spring2015/blob/master/homework/Problem_
 Word of warning: if you look at my solution without trying to solve it yourself, you are not giving yourself a chance to really learn the methods and you may find it difficult to solve such problems on the test.  So, please try to solve this one on your own first.
 
 -----------------------------------
+
+**Question**
+
+I know that S does not span R2 because there are three vectors and that's too many for R2...however, I don't know how to determine if it spans a line in R2 or a point in R2..this was also on a quiz and I don't remember ever learning how to know if it's a line or a point?
+
+**Answer**
+
+Careful!  Look again at the definition of span.  From your comment it seems you believe a set with more than two vectors cannot span R<sup>2</sup>.  This is false.  For example, the set S = {(1, 0), (0, 1), (1,1)} spans R<sup>2</sup>. 
+
+As for your other question, a point is a zero dimensional space.  Only the zero vector spans a point.  Any nonzero vector (and all its scalar multiples) spans a line in R<sup>n</sup>.  In this example, all three vectors are scalar multiples of a single vector, so S spans a line.  In general, if you have a set of vectors, and k of them are linearly independent, then the set spans a k-dimensional subspace of R<sup>n</sup> (where n is the length of the vectors).  What geometric description you give to the space depends on k.  If k=1, the space is a line. If k=2, a plane.  Don't worry about geometric description for k greater than 2.
