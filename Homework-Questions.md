@@ -82,6 +82,8 @@ I got this answer right through guess and check, but I have no idea why this bas
 
 I agree with you.  This is inconsistent, and the basis vectors for this one would be more sensibly presented as column vectors.  I'm not sure why WebAssign wants them in row vector form.  All I can say is that it looks like the answer template was set up by default to accept two row vectors... though I realize that seems arbitrary because you can resent the answer template to whatever dimensions you wish.  So I guess I don't really have a good answer for this one.  Rest assured that, when it really counts in this class (e.g. on a test), such ambiguities will not arise.  I will accept your answers as rows or columns.  Unless I specifically state that you must give the answer as a row (col) vector, it doesn't matter which you use on the test.
 
+--------------------------------------------
+
 **Question 7**
 
 I am working on the Section 5.2 Homework, Problem 1, and can't seem to get the right answer. 
@@ -100,3 +102,21 @@ I followed the formulas given form the book and discussed in class and cannot fi
 **Answer**
 
 Actually, you are not following the *correct* formula given in the book and discussed in class.  As explained in lecture, to compute length, you must use the inner product (which is not necessarily the dot product).  Since the distance d(u,v) is defined to be ||u - v||, the same comment applies to distance.  That is, use the inner product (not the dot product) to compute it.
+
+---------------------------------------
+
+**Question**
+
+Re. Prob 4.4.57: I am not sure where to begin this problem. I know how to test if something is a subspace, but now how to test if two sets share the same subspace.
+
+**Answer**
+
+The problem asks whether the sets S<sub>1</sub> = {(1,2,-1), (0,1,1), (2,5,-1)} and S<sub>2</sub> = {(-2,6,0), (1,1,2)} span the same subspace of R<sup>3</sup>.
+
+Probably the easiest way to solve this problem is to simply apply what you know about determining the subspace spanned by a given set of vectors.  That is, if you are given a set S = {v<sub>1</sub>,..., v<sub>n</sub>}, you should be able to determine a basis for the subspace span(S) of R<sup>n</sup>.  
+
+If you apply this to both S<sub>1</sub> and S<sub>2</sub> given above, then you can determine whether the sets span the same subspace of R<sup>3</sup>.  I highly recommend you review the method for finding a basis for the subspace spanned by a given set of vectors, and then try this problem again on your own.  If you get stuck, you may look at my solution posted in the file:
+
+https://github.com/williamdemeo/Math207-Spring2015/blob/master/homework/Problem_4-4-57.pdf
+
+-----------------------------------
