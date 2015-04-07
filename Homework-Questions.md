@@ -105,7 +105,7 @@ Actually, you are not following the *correct* formula given in the book and disc
 
 ---------------------------------------
 
-**Question**
+**Question 8**
 
 Re. Prob 4.4.57: I am not sure where to begin this problem. I know how to test if something is a subspace, but now how to test if two sets share the same subspace.
 
@@ -125,7 +125,7 @@ Word of warning: if you look at my solution without trying to solve it yourself,
 
 -----------------------------------
 
-**Question**
+**Question 9**
 
 I know that S does not span R2 because there are three vectors and that's too many for R2...however, I don't know how to determine if it spans a line in R2 or a point in R2..this was also on a quiz and I don't remember ever learning how to know if it's a line or a point?
 
