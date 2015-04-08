@@ -117,11 +117,7 @@ Probably the easiest way to solve this problem is to find a basis for the subspa
 
 If you apply that method to both S<sub>1</sub> and S<sub>2</sub> given above, then you can determine whether the sets span the same subspace of R<sup>3</sup>.  If you forget the method for finding a basis for the subspace spanned by a given set of vectors, then I recommend reviewing that method and then trying this problem again on your own.  
 
-If you get stuck, you may look at my solution, which is posted in the file:
-
-https://github.com/williamdemeo/Math207-Spring2015/blob/master/homework/Problem_4-4-57.pdf
-
-Word of warning: if you look at my solution without trying to solve it yourself, you are not giving yourself a chance to really learn the methods and you may find it difficult to solve such problems on the test.  So, please try to solve this one on your own first.
+If you get stuck, you may look at my solution, which I will post here soon.
 
 -----------------------------------
 
