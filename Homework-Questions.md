@@ -113,11 +113,9 @@ Re. Prob 4.4.57: I am not sure where to begin this problem. I know how to test i
 
 The problem asks whether the sets S<sub>1</sub> = {(1,2,-1), (0,1,1), (2,5,-1)} and S<sub>2</sub> = {(-2,6,0), (1,1,2)} span the same subspace of R<sup>3</sup>.
 
-Probably the easiest way to solve this problem is to find a basis for the subspace spanned by a given set of vectors.  That is, if you are given a set S = {v<sub>1</sub>,..., v<sub>n</sub>}, you should be able to determine a basis for the subspace span(S) of R<sup>n</sup>.  
+Probably the easiest way to solve this problem is to find a basis for the subspace spanned by a given set of vectors.  That is, if you are given a set S = {v<sub>1</sub>,..., v<sub>n</sub>}, you should be able to determine a basis for the subspace span(S) of R<sup>n</sup>.  (Put the vectors from S<sub>1</sub> in the **rows** of a matrix A and do row reductions to get the fully reduced RREF matrix.  Do the same for S<sub>2</sub>.)  
 
-If you apply that method to both S<sub>1</sub> and S<sub>2</sub> given above, then you can determine whether the sets span the same subspace of R<sup>3</sup>.  If you forget the method for finding a basis for the subspace spanned by a given set of vectors, then I recommend reviewing that method and then trying this problem again on your own.  
-
-If you get stuck, you may look at my solution, which I will post here soon.
+You can determine whether the sets span the same subspace of R<sup>3</sup> by checking whether you get the same fully reduced RREF matrices.  
 
 -----------------------------------
 
