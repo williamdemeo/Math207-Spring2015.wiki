@@ -128,3 +128,13 @@ I know that S does not span R2 because there are three vectors and that's too ma
 Careful!  Look again at the definition of span.  From your comment it seems you believe a set with more than two vectors cannot span R<sup>2</sup>.  This is false.  For example, the set S = {(1, 0), (0, 1), (1,1)} spans R<sup>2</sup>. 
 
 As for your other question, a point is a zero dimensional space.  Only the zero vector spans a point.  Any nonzero vector (and all its scalar multiples) spans a line in R<sup>n</sup>.  In this example, all three vectors are scalar multiples of a single vector, so S spans a line.  In general, if you have a set of vectors, and k of them are linearly independent, then the set spans a k-dimensional subspace of R<sup>n</sup> (where n is the length of the vectors).  What geometric description you give to the space depends on k.  If k=1, the space is a line. If k=2, a plane.  Don't worry about geometric description for k greater than 2.
+
+---------------------------------
+
+**Question**
+
+WebAssign HW Section 5.4 Problem 6 asks us to find the projection of the vector v = (6,4,2) onto the subspace S spanned by the vectors (0,1,1) and (1,1,0). I have worked through this problem several times, and I have even tried several similar problems with the "practice another version" button. I can do the example in the book correctly but these I have not gotten correct using the same method. I an wondering whether there is an error with WebAssign's answers for this problem?
+
+**Answer**
+
+Have you looked at example 5 in the book?  This problem is the same, but with different numbers.  Did you use the same method as described in Example 5?  You should first use the Gram-Schmidt procedure to find an orthonormal basis for S.  If you did that already, and if you want to tell me what basis you found, then I will tell you if it's correct.  Assuming you have the correct orthonormal basis for S, call the basis vectors w1 and w2, then compute the projection of v onto S as follows: <v, w1> w1 + <v, w2> w2.  Did you try this?
