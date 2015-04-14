@@ -131,7 +131,7 @@ As for your other question, a point is a zero dimensional space.  Only the zero 
 
 ---------------------------------
 
-**Question**
+**Question 10**
 
 WebAssign HW Section 5.4 Problem 6 asks us to find the projection of the vector v = (6,4,2) onto the subspace S spanned by the vectors (0,1,1) and (1,1,0). I have worked through this problem several times, and I have even tried several similar problems with the "practice another version" button. I can do the example in the book correctly but these I have not gotten correct using the same method. I an wondering whether there is an error with WebAssign's answers for this problem?
 
