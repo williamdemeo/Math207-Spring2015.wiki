@@ -138,3 +138,21 @@ WebAssign HW Section 5.4 Problem 6 asks us to find the projection of the vector 
 **Answer**
 
 Have you looked at example 5 in the book?  This problem is the same, but with different numbers.  Did you use the same method as described in Example 5?  You should first use the Gram-Schmidt procedure to find an orthonormal basis for S.  If you did that already, and if you want to tell me what basis you found, then I will tell you if it's correct.  Assuming you have the correct orthonormal basis for S, call the basis vectors w1 and w2, then compute the projection of v onto S as follows: <v, w1> w1 + <v, w2> w2.  Did you try this?
+
+-----------------------
+
+**Question 11**
+
+Problem 2 on the homework for Section 5.4 says,
+ 
+"Determine whether the points are collinear. If so, find the line y = b + m x that fits the points. (If the points are not collinear, enter NOT COLLINEAR.)"
+
+The points for my version of the problem are
+
+(0, 3), (1, 6), (2, 9)
+
+and I get the answer 3 + 3x, which WebAssign is telling me is wrong, but I have checked it a number of times.
+
+**Answer**
+
+Your answer is essentially correct, but they ask for an equation of a line, so your answer must be an equation of a line, not simply a function of x.  That is, you should enter "y = 3 + 3x" for your answer (without the quotes, of course).
