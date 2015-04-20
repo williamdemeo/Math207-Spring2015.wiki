@@ -137,7 +137,7 @@ WebAssign HW Section 5.4 Problem 6 asks us to find the projection of the vector 
 
 **Answer**
 
-Have you looked at example 5 in the book?  This problem is the same, but with different numbers.  Did you use the same method as described in Example 5?  You should first use the Gram-Schmidt procedure to find an orthonormal basis for S.  If you did that already, and if you want to tell me what basis you found, then I will tell you if it's correct.  Assuming you have the correct orthonormal basis for S, call the basis vectors w1 and w2, then compute the projection of v onto S as follows: <v, w1> w1 + <v, w2> w2.  Did you try this?
+Have you looked at example 5 in the book?  This problem is similar.  However, as I mentioned in lecture, example 5 is a little bit misleading because the vectors in that example are already orthogonal.  Therefore, to get an orthonormal set, you only have to normalize the vectors.  In this problem, you must apply the full Gram-Schmidt procedure to find an orthonormal basis for S.  Assuming you have the correct orthonormal basis for S, call the basis vectors w1 and w2, then compute the projection of v onto S as follows: <v, w1> w1 + <v, w2> w2.  Did you try this?
 
 -----------------------
 
