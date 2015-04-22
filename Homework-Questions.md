@@ -156,3 +156,18 @@ and I get the answer 3 + 3x, which WebAssign is telling me is wrong, but I have 
 **Answer**
 
 Your answer is essentially correct, but they ask for an equation of a line, so your answer must be an equation of a line, not simply a function of x.  That is, you should enter "y = 3 + 3x" for your answer (without the quotes, of course).
+
+--------------------
+
+**Question 12**
+
+Problem 9 on the 6.1 homework says:
+
+Let T be a linear transformation from P2 into P2 such that T(1) = x, T(x) = 1 + x, and T(x2) = 1 + x + x2. Find T(2 − 6x + x2).
+
+Do I set x=2, -6x=1+x and x^2=1+x+x^2? Would the answer be an ordered pair or a number? This problem doesn't make a lot of sense to me.
+
+**Answer**
+
+You are told that T is a linear transformation, so using the two linearity properties, we can write
+T(2 - 6x + x^2) = 2 T(1) - 6 T(x) + T(x^2).  To evaluate the latter expression, note that the value of each factor involving T---namely, T(1), T(x), and T(x^2)---is given to you in the problem statement.
