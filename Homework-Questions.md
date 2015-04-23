@@ -171,3 +171,36 @@ Do I set x=2, -6x=1+x and x^2=1+x+x^2? Would the answer be an ordered pair or a 
 
 You are told that T is a linear transformation, so using the two linearity properties, we can write
 T(2 - 6x + x^2) = 2 T(1) - 6 T(x) + T(x^2).  To evaluate the latter expression, note that the value of each factor involving T---namely, T(1), T(x), and T(x^2)---is given to you in the problem statement.
+
+----------------------------------
+
+**Question 13**
+
+I got the right answer for Problem 5 of the Section 5.4 homework, but I'm not sure why it's right.  Could you please explain?  The question asks us to find the orthogonal complement of the space S = span{(0, -1, 1, 1)}.
+
+**Answer**
+Let B =  {(0, -1, 1, 1)}, so that S = span B.  Notice that S is a one
+dimensional subspace of R<sup>4</sup>. (There is only one nonzero vector in the
+set B.)  Therefore, the orthogonal complement of S must have dimension
+3.  (Do you see why?)
+
+Put the vectors of B into the columns of a matrix A.  Then the
+transpose of A is the matrix A<sup>t</sup> = [0 -1 1 1].  The orthogonal
+complement of S is the null space of A<sup>t</sup>, which is the set of all
+vectors x with the property A<sup>t</sup> x = 0.
+
+Now [0 -1 1 1] x = 0  implies that the first entry of x can be
+anything (a free variable), and there are two other free variables, x3
+and x4.  So let x1 = r, x3 = s, x4 = t be the free variables.  Then x
+has the form (r x2 s t).  And since A<sup>t</sup> x = 0, we see that x2 must
+satisfy -x2 + s + t = 0.  therefore, x2 = s+t.  Therefore, the general
+form of a solution to A<sup>t</sup> x = 0 is
+
+x = r(1, 0, 0, 0) + s(0, 1, 1, 0) + t(0, 1, 0, 1)
+
+where r, s, t are arbitrary real numbers.  Thus, a basis for the
+orthogonal complement of S is {(1,0,0,0), (0,1,1,0), (0,1,0,1)}.
+
+(This answer might appear to differ from yours.  That's okay, both
+answers give a basis for the same space.)
+
