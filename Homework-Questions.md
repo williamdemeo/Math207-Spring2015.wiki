@@ -186,14 +186,14 @@ set B.)  Therefore, the orthogonal complement of S must have dimension
 
 Put the vectors of B into the columns of a matrix A.  Then the
 transpose of A is the matrix A<sup>t</sup> = [0 -1 1 1].  The orthogonal
-complement of S is the null space of A<sup>t</sup>, which is the set of all
+complement of S is the nullspace of A<sup>t</sup>, which is the set of all
 vectors x with the property A<sup>t</sup> x = 0.
 
 Now [0 -1 1 1] x = 0  implies that the first entry of x can be
-anything (a free variable), and there are two other free variables, x3
-and x4.  So let x1 = r, x3 = s, x4 = t be the free variables.  Then x
-has the form (r x2 s t).  And since A<sup>t</sup> x = 0, we see that x2 must
-satisfy -x2 + s + t = 0.  therefore, x2 = s+t.  Therefore, the general
+anything (a free variable), and there are two other free variables, x<sub>3</sub>
+and x<sub>4</sub>.  So let x<sub>1</sub> = r, x<sub>3</sub> = s, x<sub>4</sub> = t be the free variables.  Then x
+has the form (r x<sub>2</sub> s t).  And since A<sup>t</sup> x = 0, we see that x<sub>2</sub> must
+satisfy -x<sub>2</sub> + s + t = 0.  therefore, x<sub>2</sub> = s+t.  Therefore, the general
 form of a solution to A<sup>t</sup> x = 0 is
 
 x = r(1, 0, 0, 0) + s(0, 1, 1, 0) + t(0, 1, 0, 1)
@@ -201,6 +201,4 @@ x = r(1, 0, 0, 0) + s(0, 1, 1, 0) + t(0, 1, 0, 1)
 where r, s, t are arbitrary real numbers.  Thus, a basis for the
 orthogonal complement of S is {(1,0,0,0), (0,1,1,0), (0,1,0,1)}.
 
-(This answer might appear to differ from yours.  That's okay, both
-answers give a basis for the same space.)
-
+(This answer might appear to differ from yours.  That's okay, as long as both answers give a basis for the same space.)
