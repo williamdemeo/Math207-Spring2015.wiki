@@ -193,7 +193,7 @@ Now [0 -1 1 1] x = 0  implies that the first entry of x can be
 anything (a free variable), and there are two other free variables, x<sub>3</sub>
 and x<sub>4</sub>.  So let x<sub>1</sub> = r, x<sub>3</sub> = s, x<sub>4</sub> = t be the free variables.  Then x
 has the form (r x<sub>2</sub> s t).  And since A<sup>t</sup> x = 0, we see that x<sub>2</sub> must
-satisfy -x<sub>2</sub> + s + t = 0.  therefore, x<sub>2</sub> = s+t.  Therefore, the general
+satisfy -x<sub>2</sub> + s + t = 0, so x<sub>2</sub> = s+t.  Therefore, the general
 form of a solution to A<sup>t</sup> x = 0 is
 
 x = r(1, 0, 0, 0) + s(0, 1, 1, 0) + t(0, 1, 0, 1)
