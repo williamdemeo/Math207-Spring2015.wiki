@@ -214,4 +214,4 @@ I did that and got (4/5, 4) for this problem. I just don't really know how to pu
 
 **Answer**
 
-Recall that the standard matrix A for the linear transformation T is found by applying T to each of the standard basis vectors b1 = (1, 0) and b2 = (0,1).  Use T(b1) for the first column of A and use T(b2) for the second column of A.
+Recall that the standard matrix A for the linear transformation T is found by applying T to each of the standard basis vectors b<sub>1</sub> = (1, 0) and b<sub>2</sub> = (0,1).  Use T(b<sub>1</sub>) for the first column of A and use T(b<sub>2</sub>) for the second column of A.
