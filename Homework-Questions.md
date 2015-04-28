@@ -202,3 +202,16 @@ where r, s, t are arbitrary real numbers.  Thus, a basis for the
 orthogonal complement of S is {(1,0,0,0), (0,1,1,0), (0,1,0,1)}.
 
 (This answer might appear to differ from yours.  That's okay, as long as both answers give a basis for the same space.)
+
+---------------------
+
+**Question 14**
+
+In Problem 4 on the homework for Section 6.3, T is the projection onto the vector w = (3, 1) and we are asked to find the standard matrix A for the linear transformation T.
+
+I'm not quite sure where to start for this problem... I know that proj of v onto u = (dot product of u and v over dot product of u with itself) * vector u
+I did that and got (4/5, 4) for this problem. I just don't really know how to put that into a matrix A. Can you push me in the right direction? 
+
+**Answer**
+
+Recall that the standard matrix A for the linear transformation T is found by applying T to each of the standard basis vectors b1 = (1, 0) and b2 = (0,1).  Use T(b1) for the first column of A and use T(b2) for the second column of A.
