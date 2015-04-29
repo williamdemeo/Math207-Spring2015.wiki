@@ -215,3 +215,13 @@ I did that and got (4/5, 4) for this problem. I just don't really know how to pu
 **Answer**
 
 Recall that the standard matrix A for the linear transformation T is found by applying T to each of the standard basis vectors b<sub>1</sub> = (1, 0) and b<sub>2</sub> = (0,1).  Use T(b<sub>1</sub>) for the first column of A and use T(b<sub>2</sub>) for the second column of A.
+
+----------------------------
+
+**Question 15**
+
+For Problem 6 on the homework for Section 7.1, I found the eigenvalues using the equation det(gamma*Identity - A)=0 and solving for gamma. Then I tried to find the basis for the corresponding eigenspaces by plugging in gamma and solving (gamma*Identity - A)*x=0 for x using row reduction. However I got (1,1) and (1,2) and these values are wrong. When I tried to do the practice example it seemed like my signs for the basis vectors were wrong. Do you have any idea why this might be?
+
+**Answer**
+
+Good work.  You are using the correct method.  You probably just have a minor computational error.  I'll show you how to get B<sub>1</sub> and let you take it from there.  You correctly found lambda<sub>1</sub> = 3 (which you called gamma--usually we call eigenvalues lambda; it doesn't really matter, but I'll use lambda to be consistent with the textbook).  Now, 3I - A is the matrix with first row (1, 1) and second row (-2, -2).  (Check that you get this result when you compute 3I - A.)  Row reducing leaves you with the matrix with first row (1, 1) and second row (0, 0), so let x<sub>2</sub> = s, the free variable.  Then x<sub>1</sub> + x<sub>2</sub> = 0 implies x<sub>1</sub> must be -s.  So a solution looks like (-s, s), so a basis is (-1,1).  Now try to get B<sub>2</sub> using the same method, and then try part (c). If you still have trouble, feel free to post another question.
