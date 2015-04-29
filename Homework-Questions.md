@@ -220,7 +220,7 @@ Recall that the standard matrix A for the linear transformation T is found by ap
 
 **Question 15**
 
-For Problem 6 on the homework for Section 7.1, I found the eigenvalues using the equation det(lambdaI-A) = 0 and solving for lambda. Then I tried to find the basis for the corresponding eigenspaces by plugging in lambda and solving (lambdaI - A)x = 0 for x using row reduction. However I got (1,1) and (1,2) and these values are wrong. When I tried to do the practice example it seemed like my signs for the basis vectors were wrong. Do you have any idea why this might be?
+For Problem 6 on the homework for Section 7.1, I found the eigenvalues using the equation det(lambda-A) = 0 and solving for lambda. Then I tried to find the basis for the corresponding eigenspaces by plugging in lambda and solving (lambda - A)x = 0 for x using row reduction. However I got (1,1) and (1,2) and these values are wrong. When I tried to do the practice example it seemed like my signs for the basis vectors were wrong. Do you have any idea why this might be?
 
 **Answer**
 
