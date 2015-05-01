@@ -225,3 +225,16 @@ For Problem 6 on the homework for Section 7.1, I found the eigenvalues using the
 **Answer**
 
 Good work.  You are using the correct method.  You probably just have a minor computational error.  I'll show you how to get B<sub>1</sub> and let you take it from there.  You correctly found lambda<sub>1</sub> = 3, and 3I - A is a matrix with first row (1, 1) and second row (-2, -2).  (Check that you get this result when you compute 3I - A.)  Row reducing leaves you with the matrix with first row (1, 1) and second row (0, 0), so let x<sub>2</sub> = s, the free variable.  Then x<sub>1</sub> + x<sub>2</sub> = 0 implies x<sub>1</sub> must be -s.  So a solution looks like (-s, s), so a basis is (-1,1).  Now try to get B<sub>2</sub> using the same method, and then try part (c). If you still have trouble, feel free to post another question.
+
+----------------------------
+
+**Question 16**
+
+I am confused on finding the matrix A, as in the first two problems on the 6.4 assignment. I went back into my notes, and am not quite sure where the numbers are coming from. So, as I understand it, A = [T(b1) T(b2) T(b3)]. For the example we did in class, and the second problem on the homework, B' = {(1, 0, 1), (0, 2, 2), (1, 0, 0)} and T(x, y, z) = (x-y+2z, 2x+y-z, x+2y+z). 
+So I would take the first column of B', b1, and perform the transform on it. 
+   => 1-0+2(1) = 3
+      2(0)+2-2 = 0
+      1+2(0)+2 = 1
+So the first column of A should be (3, 0, 1). However, in the notes, we have (1, 2, 1), and this is correct. 
+I'm wondering what I'm doing wrong, or what steps I'm missing!
+Thanks!
