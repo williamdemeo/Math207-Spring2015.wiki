@@ -262,3 +262,13 @@ To compute A', you could
 2. compute A' = P<sup>-1</sup>A P.
 
 I recommend you take a small 2x2 example and try it both ways to see that you get the same answer.
+
+It is important to keep in mind that A is the matrix that represents T in the standard basis.  That is, A satisfies the equation 
+
+T(v) = Av
+
+whereas A' satisfies the equation
+
+[T(v)]<sub>B'</sub> = A'[v]<sub>B'</sub>
+
+Remember what this means: if you give me the B'-basis representation of a vector v, denoted [v]<sub>B'</sub>, then I can give you the B'-basis representation of applying T to v by computing A'[v]<sub>B'</sub>.
