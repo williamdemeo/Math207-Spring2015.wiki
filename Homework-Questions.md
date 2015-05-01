@@ -238,3 +238,27 @@ So I would take the first column of B', b1, and perform the transform on it.
 So the first column of A should be (3, 0, 1). However, in the notes, we have (1, 2, 1), and this is correct. 
 I'm wondering what I'm doing wrong, or what steps I'm missing!
 Thanks!
+
+**Answer**
+
+Good question.  This is actually a mistake that I made at the blackboard (which I could excuse as a notation clash).  What I meant was that, to get the matrix A in the standard basis, you must apply T to the standard basis vectors.  When T takes three arguments, x, y, z, the basis vectors are b<sub>1</sub> = (1, 0, 0), b<sub>2</sub> = (0,1,0), b<sub>3</sub> = (0,0,1).
+
+In the problem in question, I made the unfortunate choice to use the labels b<sub>1</sub>, b<sub>2</sub>, and b<sub>3</sub> for the basis vectors from B' as well.  Sorry for the confusion.
+
+To summarize:
+
++ To compute the "standard" matrix A representing the transformation T, apply T to the standard basis vectors and use the resulting vectors as the columns of A.
+
++ To compute the matrix A' that represents the transformation T in the basis B', that is, A' will satisfy the equation
+
+[T(v)]<sub>B'</sub> = A'[v]<sub>B'</sub>, 
+
+there are two ways.  Both involve the matrix P whose columns are the basis vectors in B'. 
+
+To compute A', you could
+
+1. apply T to the basis vectors in B', and then multiply by P<sup>-1</sup>, or alternatively,
+
+2. compute A' = P<sup>-1</sup>A P.
+
+I recommend you take a small 2x2 example and try it both ways to see that you get the same answer.
