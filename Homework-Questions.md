@@ -241,7 +241,7 @@ Thanks!
 
 **Answer**
 
-Good question.  This is actually a mistake that I made at the blackboard (which I could excuse as a notation clash).  What I meant was that, to get the matrix A in the standard basis, you must apply T to the standard basis vectors.  When T takes three arguments, x, y, z, the basis vectors are b<sub>1</sub> = (1, 0, 0), b<sub>2</sub> = (0,1,0), b<sub>3</sub> = (0,0,1).
+Good question.  This is actually a mistake that I made at the blackboard (which I could excuse as a notation clash).  What I meant was that, to get the matrix A in the standard basis, you must apply T to the standard basis vectors.  When T takes three arguments, x, y, z, the standard basis vectors are b<sub>1</sub> = (1, 0, 0), b<sub>2</sub> = (0,1,0), b<sub>3</sub> = (0,0,1).
 
 In the problem in question, I made the unfortunate choice to use the labels b<sub>1</sub>, b<sub>2</sub>, and b<sub>3</sub> for the basis vectors from B' as well.  Sorry for the confusion.
 
